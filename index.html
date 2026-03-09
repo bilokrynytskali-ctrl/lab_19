@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eShop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__logo">eShop</div>
+    <button class="header__btn" id="open-modal-btn">create Product</button>
+  </header>
+
+  <div class="overlay" id="overlay">
+    <div class="modal" id="modal">
+      <div class="modal__header">
+        <h2>Create product</h2>
+        <button class="modal__close" id="close-modal-btn">&#x2715;</button>
+      </div>
+      <form class="modal__form" id="product-form" novalidate>
+
+        <label>Title: <span class="req">*</span></label>
+        <input type="text" id="title" />
+        <span class="error" id="title-error"></span>
+
+        <label>Description: <span class="req">*</span></label>
+        <textarea id="description" rows="3"></textarea>
+        <span class="error" id="description-error"></span>
+
+        <label>Price: <span class="req">*</span></label>
+        <input type="number" id="price" min="0" />
+        <span class="error" id="price-error"></span>
+
+        <label>Discount: <span class="req">*</span></label>
+        <input type="number" id="discount" min="0" />
+        <span class="error" id="discount-error"></span>
+
+        <label>In stock:</label>
+        <input type="number" id="stock" min="0" />
+
+        <label>Brand:</label>
+        <input type="text" id="brand" />
+
+        <label>Category: <span class="req">*</span></label>
+        <select id="category">
+          <option value="smartphones">Smartphones</option>
+          <option value="laptops">Laptops</option>
+          <option value="fragrances">Fragrances</option>
+          <option value="skincare">Skincare</option>
+          <option value="groceries">Groceries</option>
+        </select>
+        <span class="error" id="category-error"></span>
+
+        <label>Link to picture: <span class="req">*</span></label>
+        <input type="text" id="thumbnail" />
+        <span class="error" id="thumbnail-error"></span>
+
+        <button type="submit" class="save-btn">Save Product</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

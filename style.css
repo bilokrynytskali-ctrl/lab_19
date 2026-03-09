@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+}
+
+.header {
+  background: #4a5568;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 52px;
+}
+
+.header__logo {
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.header__btn {
+  background: #2d3748;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.header__btn:hover {
+  background: #1a202c;
+}
+
+.overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 100;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay.active {
+  display: flex;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 8px;
+  width: 420px;
+  max-width: 95vw;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+.modal__header {
+  background: #4a5568;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-radius: 8px 8px 0 0;
+}
+
+.modal__header h2 {
+  font-size: 18px;
+}
+
+.modal__close {
+  background: none;
+  border: 1px solid #fff;
+  color: #fff;
+  width: 26px;
+  height: 26px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal__close:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.modal__form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.modal__form label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #2d3748;
+  margin-top: 8px;
+}
+
+.req {
+  color: #e53e3e;
+}
+
+.modal__form input,
+.modal__form textarea,
+.modal__form select {
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #1e293b;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.modal__form input:focus,
+.modal__form textarea:focus,
+.modal__form select:focus {
+  border-color: #4a5568;
+}
+
+.modal__form textarea {
+  resize: vertical;
+}
+
+.error {
+  color: #e53e3e;
+  font-size: 11px;
+  min-height: 14px;
+}
+
+.save-btn {
+  margin-top: 16px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.save-btn:hover {
+  background: #f0f4f8;
+}
